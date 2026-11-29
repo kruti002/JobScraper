@@ -40660,5 +40660,23 @@
     "location": "Columbia, MD, United States",
     "resume_variant": "Cloud",
     "posted": "2026-11-27T00:00:00+00:00"
+  },
+  {
+    "company": "micro1",
+    "role": "Autodesk Fusion CAM Expert",
+    "url": "https://himalayas.app/companies/micro1/jobs/autodesk-fusion-cam-expert?utm_source=api",
+    "source": "himalayas",
+    "location": "Remote",
+    "resume_variant": "SWE",
+    "posted": "2026-11-29T13:00:06+00:00"
+  },
+  {
+    "company": "**Tensor Auto**",
+    "role": "**Software Engineer: Sensor Calibration**",
+    "url": "https://jobright.ai/jobs/info/6a987e47af954907d6573a56?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "San Jose, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-11-29T00:00:00+00:00"
   }
 ]
