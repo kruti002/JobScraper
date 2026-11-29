@@ -40642,5 +40642,23 @@
     "location": "Canada Santa Clara, CA United States",
     "resume_variant": "SWE",
     "posted": "3d"
+  },
+  {
+    "company": "Nuvant Consulting Group",
+    "role": "Business Relations Advisor",
+    "url": "https://himalayas.app/companies/nuvant-consulting-group/jobs/business-relations-advisor-9098723303?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "Cloud",
+    "posted": "2026-11-29T00:09:27+00:00"
+  },
+  {
+    "company": "**Intezra, Inc.**",
+    "role": "**Infrastructure Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b0b1361dd884ad2cc5910a4?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Columbia, MD, United States",
+    "resume_variant": "Cloud",
+    "posted": "2026-11-27T00:00:00+00:00"
   }
 ]
