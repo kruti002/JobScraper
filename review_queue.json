@@ -42766,5 +42766,446 @@
     "location": "San Jose, CA, United States",
     "resume_variant": "Cloud",
     "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "H-E-B",
+    "role": "Software Engineer 1",
+    "url": "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Austin, TX San Antonio, TX",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "McKinstry",
+    "role": "AI Software Development Intern",
+    "url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Seattle, WA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Chick-fil-A",
+    "role": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
+    "url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Atlanta, GA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "CareBridge",
+    "role": "Engineering Intern",
+    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "5 locations Indianapolis, IN Richmond, VA Chicago, IL Mason, OH Atlanta, GA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "CareBridge",
+    "role": "Engineering Graduate Intern",
+    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "5 locations Indianapolis, IN Richmond, VA Chicago, IL Mason, OH Atlanta, GA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Jones Lang LaSalle",
+    "role": "Data Analytics Intern",
+    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Atlanta, GA",
+    "resume_variant": "Data",
+    "posted": "0d"
+  },
+  {
+    "company": "chime",
+    "role": "Software Engineer",
+    "url": "https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002",
+    "source": "greenhouse",
+    "location": "San Francisco, CA, USA",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T13:56:11-05:00"
+  },
+  {
+    "company": "rescale",
+    "role": "Intern - Agentic AI Solutions",
+    "url": "https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3",
+    "source": "yc-ashby",
+    "location": "Remote (United States) Remote",
+    "resume_variant": "ML",
+    "posted": "2026-12-04T16:36:31.495000+00:00"
+  },
+  {
+    "company": "**iCatalyst, Inc.**",
+    "role": "**Software Developer I**",
+    "url": "https://jobright.ai/jobs/info/6b133edc593d8542eff55af2?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "McLean, VA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Skyworks Solutions, Inc.**",
+    "role": "**Test Engineer 1**",
+    "url": "https://jobright.ai/jobs/info/6b133e2364a918e3999f9be2?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Austin, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**iCatalyst, Inc.**",
+    "role": "**Software Developer I**",
+    "url": "https://jobright.ai/jobs/info/6b133d6d64a918e3999f9b55?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "McLean, VA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Comcast**",
+    "role": "**Software Engineer 1**",
+    "url": "https://jobright.ai/jobs/info/6b133cd7593d8542eff55944?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "New York, NY, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**John Deere**",
+    "role": "**Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b12eb6e64a918e3999f6463?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Waterloo, IA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Mercado Eletr\u00f4nico**",
+    "role": "**Forward Deployed Engineer Junior**",
+    "url": "https://jobright.ai/jobs/info/6b13330527e95e21ac71805a?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Denver, CO, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Louisiana Economic Development**",
+    "role": "**Associate Application Developer IBM Tech & Red Hat - 2027**",
+    "url": "https://jobright.ai/jobs/info/6b132b0364a918e3999f91b1?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Baton Rouge, LA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Flexential**",
+    "role": "**Critical Infrastructure Engineer - Flexential Talent Community**",
+    "url": "https://jobright.ai/jobs/info/6b1329e97a4d7d5d6e91d2d9?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Douglasville, GA, United States",
+    "resume_variant": "Cloud",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Better Direct**",
+    "role": "**Software Development Engineer (Full Stack \u2013 CRM Application)**",
+    "url": "https://jobright.ai/jobs/info/6b1326f364a918e3999f8eab?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Tempe, AZ, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Netic**",
+    "role": "**Software Engineer, Gap Year**",
+    "url": "https://jobright.ai/jobs/info/6b1320dc64a918e3999f89c4?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "San Francisco, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Amazon**",
+    "role": "**Amazon Dedicated Cloud Engineer, Pyxis**",
+    "url": "https://jobright.ai/jobs/info/6b131e3a7a4d7d5d6e91c9ff?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Arlington, VA, United States",
+    "resume_variant": "Cloud",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Microsoft**",
+    "role": "**Software Engineer- CTJ - POLY**",
+    "url": "https://jobright.ai/jobs/info/6b131d9f1d0a5ca530b40c5a?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Annapolis Junction, MD, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**STR**",
+    "role": "**Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b008a1adfa58e4c244dc1c7?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Woburn, MA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**STR**",
+    "role": "**Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b008a1789d8ca1e84957106?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Arlington, VA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Affirm**",
+    "role": "**Software Engineer I, Backend**",
+    "url": "https://jobright.ai/jobs/info/6b131931593d8542eff54133?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**The Henry M. Jackson Foundation for the Advancement of Military Medicine**",
+    "role": "**Programmer Analyst - ASC**",
+    "url": "https://jobright.ai/jobs/info/6b1314c727e95e21ac716b0c?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Bethesda, MD, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**RC Willey**",
+    "role": "**Frontend Web Developer I**",
+    "url": "https://jobright.ai/jobs/info/6b130c1964a918e3999f7caa?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "South Salt Lake, UT, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**RC Willey**",
+    "role": "**Backend Web Developer I**",
+    "url": "https://jobright.ai/jobs/info/6b130bd71d0a5ca530b401fb?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "South Salt Lake, UT, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**RK&K**",
+    "role": "**Project Developer I**",
+    "url": "https://jobright.ai/jobs/info/6b12c560cb4e76ecee64125d?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Washington, DC, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Capgemini**",
+    "role": "**Java Developer Job Details / Capgemini**",
+    "url": "https://jobright.ai/jobs/info/6b11db74cb4e76ecee63bada?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Dallas, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Nordic Semiconductor**",
+    "role": "**Embedded OS Field Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b12d5687a4d7d5d6e919431?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Boston, MA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Eaton Steel Bar Company**",
+    "role": "**Jr. Oracle ERP/Application Developer**",
+    "url": "https://jobright.ai/jobs/info/6b12fe6064a918e3999f726d?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Oak Park, MI, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Esri**",
+    "role": "**C++ Software Developer I - Raster Analysis**",
+    "url": "https://jobright.ai/jobs/info/6b1099eca32d5866a7ba8775?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Redlands, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**WOOD Federal Solutions**",
+    "role": "**Software Engineer Level 0**",
+    "url": "https://jobright.ai/jobs/info/6b12ed36593d8542eff52425?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Fort Meade, MD, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Hach**",
+    "role": "**Firmware Engineer**",
+    "url": "https://jobright.ai/jobs/info/6ad8f6a3b0725dc268dd79e0?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Austin, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Lockheed Martin**",
+    "role": "**Software Engineer - Early Career**",
+    "url": "https://jobright.ai/jobs/info/6b11d4a459467c9f3c096bc9?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Huntsville, AL, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Pave Finance**",
+    "role": "**Software Engineer 1**",
+    "url": "https://jobright.ai/jobs/info/6b12d65927e95e21ac713d76?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "New York, NY, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Women In Science**",
+    "role": "**Early Career RF Embedded Software Computer Engineer, Onsite**",
+    "url": "https://jobright.ai/jobs/info/6b12cbb427e95e21ac71385f?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Albuquerque, NM, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**MatX**",
+    "role": "**Formal Verification Engineer**",
+    "url": "https://jobright.ai/jobs/info/6a8dbb62cc0cf27068524b7a?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Mountain View, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**SoFi**",
+    "role": "Software Engineer, Data Platform (Master's)",
+    "url": "https://go.vansh.nyc/1Sn?s=A",
+    "source": "github-vanshb03",
+    "location": "Seattle, WA",
+    "resume_variant": "SWE",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**General Motors**",
+    "role": "**Software Engineer AV HIL Platform and Services (Early Career)**",
+    "url": "https://jobright.ai/jobs/info/6b131dcb7a4d7d5d6e91c988?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Sunnyvale, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**Amazon Web Services (AWS)**",
+    "role": "**Amazon Dedicated Cloud Engineer, Pyxis**",
+    "url": "https://jobright.ai/jobs/info/6b13393a1d0a5ca530b41dc1?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Arlington, VA, United States",
+    "resume_variant": "Cloud",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**State of Florida**",
+    "role": "**APPLICATION SYSTEMS PROGRAMMER I - 76000005**",
+    "url": "https://jobright.ai/jobs/info/6b132964593d8542eff54ec0?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Tallahassee, FL, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**Leidos**",
+    "role": "**Entry Level Software Tester**",
+    "url": "https://jobright.ai/jobs/info/6b131002593d8542eff53ceb?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Huntsville, AL, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**Citi**",
+    "role": "**Digital Android Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b1308ae593d8542eff53811?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Irving, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**Applied Materials**",
+    "role": "**Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA)**",
+    "url": "https://jobright.ai/jobs/info/6b131dbe27e95e21ac71718c?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Santa Clara, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**AAA Auto Club Enterprises**",
+    "role": "**Associate Cloud Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b131e727a4d7d5d6e91ca30?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Costa Mesa, CA, United States",
+    "resume_variant": "Cloud",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**Invenergy**",
+    "role": "**Platform Developer I, Business Applications**",
+    "url": "https://jobright.ai/jobs/info/6b11f5edceef8eadd2d71f80?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Chicago, IL, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "T-Mobile",
+    "role": "Software Engineering Intern",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Atlanta, GA",
+    "resume_variant": "SWE",
+    "posted": "2d"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Software Engineer Intern - AI Inference Systems",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Canada Remote in Canada",
+    "resume_variant": "SWE",
+    "posted": "2d"
+  },
+  {
+    "company": "**Capgemini**",
+    "role": "Junior Data & AI Engineer",
+    "url": "https://go.vansh.nyc/1PC?s=A",
+    "source": "github-vanshb03",
+    "location": "New York, NY",
+    "resume_variant": "ML",
+    "posted": "2026-12-02T00:00:00+00:00"
   }
 ]
