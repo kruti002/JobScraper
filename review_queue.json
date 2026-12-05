@@ -43207,5 +43207,284 @@
     "location": "New York, NY",
     "resume_variant": "ML",
     "posted": "2026-12-02T00:00:00+00:00"
+  },
+  {
+    "company": "Affirm",
+    "role": "Software Engineer 1 - Backend",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222698003?utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Remote in Canada",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Affirm",
+    "role": "Software Engineer 1 - Backend",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003?utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Remote in USA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Ambiq",
+    "role": "Verification Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Austin, TX",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "**Amazon Web Services (AWS)**",
+    "role": "**ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering**",
+    "url": "https://jobright.ai/jobs/info/6ad9deff4c3adc437cec7c57?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Herndon, VA, United States",
+    "resume_variant": "Cloud",
+    "posted": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "company": "**Amazon Web Services (AWS)**",
+    "role": "**ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering**",
+    "url": "https://jobright.ai/jobs/info/6ad9384167bec1d0d9c8489c?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Jessup, MD, United States",
+    "resume_variant": "Cloud",
+    "posted": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "company": "**Amazon Web Services (AWS)**",
+    "role": "**ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering**",
+    "url": "https://jobright.ai/jobs/info/6ad939a4b0725dc268ddb218?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Arlington, VA, United States",
+    "resume_variant": "Cloud",
+    "posted": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "company": "**Book of the Month**",
+    "role": "**Associate Product Engineer**",
+    "url": "https://jobright.ai/jobs/info/6af8b4c142ae65e2c8f3e05d?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "New York, NY, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "company": "**WhiteOptics LLC**",
+    "role": "**Specialist Growth & Transformation Software Engineering BUILD Program Job Details / Acuity Inc.**",
+    "url": "https://jobright.ai/jobs/info/6b015e2aa512f514bbde2e57?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Atlanta, GA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "company": "**CACI International Inc**",
+    "role": "**Early Career NASA Spacecraft Flight Software Development Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b1342f68871bada0e281273?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Houston, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "company": "Dexcom",
+    "role": "Software Development Engineer 1",
+    "url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-California/SW-Development-Engineer-1_JR122210?utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "California",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "T-Mobile",
+    "role": "Software Engineer Intern",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Atlanta, GA",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Agentic AI Engineer Intern - Summer 2027",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Canada Santa Clara, CA United States",
+    "resume_variant": "ML",
+    "posted": "1d"
+  },
+  {
+    "company": "NCR Voyix",
+    "role": "Software Engineer Intern",
+    "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Atlanta, GA",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "**NVIDIA**",
+    "role": "**Developer Technology Engineer, Compute Compression and Data Processing \u2013 New College Grad 2027**",
+    "url": "https://jobright.ai/jobs/info/6b1239dfd9699dd7c0d9286a?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Santa Clara, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**PayPal**",
+    "role": "**Software Engineer, Backend Python**",
+    "url": "https://jobright.ai/jobs/info/6b13e08319a2251d9057ec3b?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "New York, NY, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Venmo**",
+    "role": "**Software Engineer, Backend Python**",
+    "url": "https://jobright.ai/jobs/info/6b13675d77e3753873e1e584?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Austin, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Venmo**",
+    "role": "**Software Engineer, Backend Python**",
+    "url": "https://jobright.ai/jobs/info/6b135fe01d0a5ca530b43718?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Austin, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**RTX**",
+    "role": "**HWIL Software Engineer I**",
+    "url": "https://jobright.ai/jobs/info/6b135e178871bada0e28233f?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Tucson, AZ, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Auria Space**",
+    "role": "**Software Analyst - RA-An**",
+    "url": "https://jobright.ai/jobs/info/6b134ba519a2251d9057c837?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Colorado Springs, CO, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**TP-Link Systems Inc.**",
+    "role": "**Junior Embedded Software Engineer - Linux & Networking**",
+    "url": "https://jobright.ai/jobs/info/6b134a8219a2251d9057c6f4?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Irvine, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**IBM**",
+    "role": "**Associate Application Developer IBM Tech & Red Hat - 2027**",
+    "url": "https://jobright.ai/jobs/info/6b134284593d8542eff55df2?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Baton Rouge, Louisiana, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Dexcom**",
+    "role": "**SW Development Engineer 1**",
+    "url": "https://jobright.ai/jobs/info/6b1341d7593d8542eff55d80?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "California, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**Skyworks Solutions, Inc.**",
+    "role": "**Test Engineer 1**",
+    "url": "https://jobright.ai/jobs/info/6b133fa78871bada0e280f90?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Austin, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**Tandem Diabetes Care**",
+    "role": "**Software Test Engineer I (Systems Test)**",
+    "url": "https://jobright.ai/jobs/info/6b1377d6de6c72603b5124fc?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "San Diego, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**State of Arizona**",
+    "role": "**C#.NET Entry/Intermediate Developer**",
+    "url": "https://jobright.ai/jobs/info/6b134a6e1d0a5ca530b42bbd?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Arizona, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**Amazon Web Services (AWS)**",
+    "role": "**Amazon Dedicated Cloud Engineer, Pyxis**",
+    "url": "https://jobright.ai/jobs/info/6b13aae905340fd786c51101?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Herndon, VA, United States",
+    "resume_variant": "Cloud",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**TP-Link Systems Inc.**",
+    "role": "**Junior Embedded Software Engineer - Linux & Networking**",
+    "url": "https://jobright.ai/jobs/info/6b1365d477e3753873e1e50a?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Irvine, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "**Citi**",
+    "role": "**Digital Android Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b130fcc8871bada0e27f1ab?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Irving, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "company": "outset",
+    "role": "Quality Engineer",
+    "url": "https://jobs.ashbyhq.com/outset/33e245ec-76d4-4b00-8265-9bf774db2d6d",
+    "source": "yc-ashby",
+    "location": "San Francisco Remote",
+    "resume_variant": "SWE",
+    "posted": "2026-12-01T01:07:16.804000+00:00"
+  },
+  {
+    "company": "spotify",
+    "role": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
+    "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
+    "source": "lever",
+    "location": "New York, NY",
+    "resume_variant": "ML",
+    "posted": "2026-11-30T20:54:57.465000+00:00"
+  },
+  {
+    "company": "spotify",
+    "role": "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
+    "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+    "source": "lever",
+    "location": "New York, NY",
+    "resume_variant": "ML",
+    "posted": "2026-11-30T20:53:05.490000+00:00"
   }
 ]
