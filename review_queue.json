@@ -43486,5 +43486,104 @@
     "location": "New York, NY",
     "resume_variant": "ML",
     "posted": "2026-11-30T20:53:05.490000+00:00"
+  },
+  {
+    "company": "Amazon",
+    "role": "Software Engineering Intern",
+    "url": "https://www.amazon.jobs/jobs/10621267/apply",
+    "source": "github-speedyapply",
+    "location": "San Francisco, CA",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "Amazon",
+    "role": "Software Engineering Intern",
+    "url": "https://www.amazon.jobs/jobs/10621266/apply",
+    "source": "github-speedyapply",
+    "location": "San Francisco, CA",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "Amazon",
+    "role": "Software Engineering Intern",
+    "url": "https://www.amazon.jobs/jobs/10621265/apply",
+    "source": "github-speedyapply",
+    "location": "San Francisco, CA",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "Amazon",
+    "role": "Software Engineering Intern",
+    "url": "https://www.amazon.jobs/jobs/10621264/apply",
+    "source": "github-speedyapply",
+    "location": "San Francisco, CA",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "Amazon",
+    "role": "Software Engineering Intern",
+    "url": "https://www.amazon.jobs/jobs/10621263/apply",
+    "source": "github-speedyapply",
+    "location": "San Francisco, CA",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "Amazon",
+    "role": "Software Engineering Intern",
+    "url": "https://www.amazon.jobs/jobs/10621262/apply",
+    "source": "github-speedyapply",
+    "location": "San Francisco, CA",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "**Neuralink**",
+    "role": "**Embedded Software Engineer, Implant Embedded Systems**",
+    "url": "https://jobright.ai/jobs/info/6a3e6aa48bfad862bc99f961?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Austin, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "company": "**Rhoback**",
+    "role": "**Associate Frontend Developer, UI/UX**",
+    "url": "https://jobright.ai/jobs/info/6b1263f859467c9f3c09ac8b?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Charlottesville, VA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "company": "Amazon",
+    "role": "Software Engineering Intern",
+    "url": "https://www.amazon.jobs/jobs/10619681/apply",
+    "source": "github-speedyapply",
+    "location": "San Francisco, CA",
+    "resume_variant": "SWE",
+    "posted": "2d"
+  },
+  {
+    "company": "**PayPal**",
+    "role": "**Software Engineer, Backend Python**",
+    "url": "https://jobright.ai/jobs/info/6b14426394d171c12f0e4701?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Austin, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "**CNH**",
+    "role": "**Test Engineer I**",
+    "url": "https://jobright.ai/jobs/info/6a84fe2258ded76ad8fea3eb?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Oak Brook, IL, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-04T00:00:00+00:00"
   }
 ]
