@@ -43585,5 +43585,41 @@
     "location": "Oak Brook, IL, United States",
     "resume_variant": "SWE",
     "posted": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "company": "Ruvixx",
+    "role": "LATAM - Jr Solutions Developer",
+    "url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
+    "source": "remoteok",
+    "location": "Latin America Remote",
+    "resume_variant": "SWE",
+    "posted": "2026-12-05T13:00:04+00:00"
+  },
+  {
+    "company": "Miratech",
+    "role": "Site Reliability Engineer (AWS & GCP)",
+    "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+    "source": "remoteok",
+    "location": "Canada Only Remote",
+    "resume_variant": "Cloud",
+    "posted": "2026-12-05T12:00:04+00:00"
+  },
+  {
+    "company": "**Invisible Technologies**",
+    "role": "**Workflows and Integrations (SWE)**",
+    "url": "https://jobright.ai/jobs/info/6b14f5ea8417a14ef1863344?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "company": "**Meta**",
+    "role": "**Software Engineer, Systems**",
+    "url": "https://jobright.ai/jobs/info/6b10967247161f4e18f5d616?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Bellevue, WA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-05T00:00:00+00:00"
   }
 ]
