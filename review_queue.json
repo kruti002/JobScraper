@@ -46519,5 +46519,68 @@
     "location": "Seattle, WA, United States",
     "resume_variant": "SWE",
     "posted": "2026-12-12T00:00:00+00:00"
+  },
+  {
+    "company": "Invenergy",
+    "role": "Applied AI Intern - Enterprise Analytics & AI",
+    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Chicago, IL",
+    "resume_variant": "Data",
+    "posted": "0d"
+  },
+  {
+    "company": "Invenergy",
+    "role": "Data Engineer Intern - Operations Engineering",
+    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Chicago, IL",
+    "resume_variant": "Data",
+    "posted": "0d"
+  },
+  {
+    "company": "Compassus",
+    "role": "Labor Generalist I",
+    "url": "https://himalayas.app/companies/compassus/jobs/labor-generalist-i?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "ML",
+    "posted": "2026-12-14T14:48:35+00:00"
+  },
+  {
+    "company": "**ByteDance**",
+    "role": "**Software Engineer, Distributed Storage**",
+    "url": "https://jobright.ai/jobs/info/6b1fe40722255db1d5b290ec?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "San Jose, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-14T00:00:00+00:00"
+  },
+  {
+    "company": "**ByteDance**",
+    "role": "**Backend Software Engineer (Multiple Positions)**",
+    "url": "https://jobright.ai/jobs/info/6b1fc8168c0267a4944618b8?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Seattle, WA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-14T00:00:00+00:00"
+  },
+  {
+    "company": "**Smateso GmbH**",
+    "role": "**Softwareentwickler**",
+    "url": "https://jobright.ai/jobs/info/6b1f5a658765b02ed79bb324?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-13T00:00:00+00:00"
+  },
+  {
+    "company": "**Cognizant**",
+    "role": "**Full Stack Software Developer**",
+    "url": "https://jobright.ai/jobs/info/6b1c2bb15ce7b69084d9c9e3?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Plano, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-12T00:00:00+00:00"
   }
 ]
