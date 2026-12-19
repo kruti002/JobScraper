@@ -49057,5 +49057,212 @@
     "location": "Greenwood Village, CO, United States",
     "resume_variant": "SWE",
     "posted": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "company": "Amazon",
+    "role": "Software Development Engineer New Grad - Product Knowledge Store",
+    "url": "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store?utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Seattle, WA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Amazon",
+    "role": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "url": "https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Austin, TX",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Amazon",
+    "role": "Junior Software Development Engineer Intern - Jr. Developer Program",
+    "url": "https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Seattle, WA Bellevue, WA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "lambda",
+    "role": "Software Engineer \u2013 Identity & Access Management",
+    "url": "https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a",
+    "source": "ashby",
+    "location": "Bellevue Office Remote",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T23:04:11.780000+00:00"
+  },
+  {
+    "company": "Corelation, Inc.",
+    "role": "API Integration Analyst",
+    "url": "https://himalayas.app/companies/corelation-inc/jobs/api-integration-analyst?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T22:51:00+00:00"
+  },
+  {
+    "company": "Interstates Companies",
+    "role": "Technical Assistant",
+    "url": "https://himalayas.app/companies/interstates-companies/jobs/technical-assistant?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "ML",
+    "posted": "2026-12-18T22:23:16+00:00"
+  },
+  {
+    "company": "AssetMark",
+    "role": "Junior Calculations Software Engineer",
+    "url": "https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115?utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Austin, TX",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "Prointegrate",
+    "role": "Firearms and Ammunition Specialist",
+    "url": "https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117",
+    "source": "remoteok",
+    "location": "Remote",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:46+00:00"
+  },
+  {
+    "company": "**Amazon**",
+    "role": "**Software Engineer I, Product Engineering - Discovery & Recommendations**",
+    "url": "https://jobright.ai/jobs/info/6b25af68095adb9185287092?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "San Francisco, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Twitch**",
+    "role": "**Software Engineer I, Product Engineering - Discovery & Recommendations**",
+    "url": "https://jobright.ai/jobs/info/6b25acb46b78cb63837070ec?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "San Francisco, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**TikTok USDS Joint Venture**",
+    "role": "**Test Development Engineer - Software Assurance**",
+    "url": "https://jobright.ai/jobs/info/6b25a5f98c05d77f41266c5d?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Washington, DC, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**TikTok USDS Joint Venture**",
+    "role": "**Test Development Engineer - Software Assurance**",
+    "url": "https://jobright.ai/jobs/info/6b25a6128adab3bec560b121?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "San Jose, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Nintendo**",
+    "role": "**[Assoc Engineer [NTD]](https://jobright.ai/jobs/info/6b259d4f14df4cb6e63c5f19?utm_campaign=Software%20Engineering&utm_source=1103)**",
+    "url": "http://nintendo.com",
+    "source": "github-jobright",
+    "location": "Redmond, WA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**CGI**",
+    "role": "**Software Developer \u2013 Entry Level**",
+    "url": "https://jobright.ai/jobs/info/6b259954095adb9185286512?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Charlotte, NC, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Roblox**",
+    "role": "**Software Engineer, Continuous Integration**",
+    "url": "https://jobright.ai/jobs/info/6b259262095adb91852861b0?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "San Mateo, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Hewlett Packard Enterprise**",
+    "role": "**Embedded Software Developer - Entry**",
+    "url": "https://jobright.ai/jobs/info/6b230b63714c4b0694cf15c1?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Spring, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Infosys**",
+    "role": "**.NET Full Stack Developer**",
+    "url": "https://jobright.ai/jobs/info/6b2592378adab3bec560a5cf?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Austin, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**BNY**",
+    "role": "**Associate, Full-Stack Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b2538f114df4cb6e63c2c97?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "New York, NY, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Wipro**",
+    "role": "**Software Test Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b259bdd8adab3bec560abeb?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Redmond, Washington, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "company": "**Hewlett Packard Enterprise**",
+    "role": "**Technical Enablement Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b2591198adab3bec560a504?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Greenwood Village, CO, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "company": "**Hewlett Packard Enterprise**",
+    "role": "**Technical Enablement Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b25ac15095adb9185286f40?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Greenwood Village, CO, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "company": "**Daimler Truck North America**",
+    "role": "**Junior Full Stack Developer / BSA - CHEC**",
+    "url": "https://jobright.ai/jobs/info/6b25a61e6b78cb6383706e91?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Fort Mill, SC, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "company": "**Cognizant**",
+    "role": "**Full Stack Software Developer**",
+    "url": "https://jobright.ai/jobs/info/6b1c2bb85ce7b69084d9c9e9?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Plano, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-17T00:00:00+00:00"
   }
 ]
