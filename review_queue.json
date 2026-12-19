@@ -49264,5 +49264,194 @@
     "location": "Plano, TX, United States",
     "resume_variant": "SWE",
     "posted": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "company": "Ambiq",
+    "role": "MCU Software Security Intern",
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Austin, TX",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "micro1",
+    "role": "Backend Engineer",
+    "url": "https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api",
+    "source": "himalayas",
+    "location": "Remote",
+    "resume_variant": "Cloud",
+    "posted": "2026-12-19T05:20:30+00:00"
+  },
+  {
+    "company": "porter",
+    "role": "Banquet Server",
+    "url": "https://porter.works/careers/?gh_jid=4560974009",
+    "source": "yc-greenhouse",
+    "location": "Seattle, WA",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T20:11:20-05:00"
+  },
+  {
+    "company": "Santander",
+    "role": "Data & Analytics Intern",
+    "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Boston, MA",
+    "resume_variant": "Data",
+    "posted": "1d"
+  },
+  {
+    "company": "**TriNet**",
+    "role": "Associate Front-End Developer",
+    "url": "https://go.vansh.nyc/25I?s=A",
+    "source": "github-vanshb03",
+    "location": "Remote Atlanta, GA",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Hedge Specialty**",
+    "role": "New Grad: Software Engineer",
+    "url": "https://go.vansh.nyc/25M?s=A",
+    "source": "github-vanshb03",
+    "location": "San Francisco, CA",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Amazon**",
+    "role": "New Grad: Software Development Engineer, Product Knowledge Store",
+    "url": "https://go.vansh.nyc/25J?s=A",
+    "source": "github-vanshb03",
+    "location": "Seattle, WA",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**CGI**",
+    "role": "**Software Developer \u2013 Entry Level**",
+    "url": "https://jobright.ai/jobs/info/6b2609206b78cb6383708fea?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Denver, CO, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**BAE Systems**",
+    "role": "**Junior Developer**",
+    "url": "https://jobright.ai/jobs/info/6b1437db94d171c12f0e4378?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "McLean, VA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**California Department of Health Care Services**",
+    "role": "**Medi-Cal Eligibility Data System (MEDS) Developer**",
+    "url": "https://jobright.ai/jobs/info/6b25c01014df4cb6e63c72a9?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Sacramento, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**TriNet**",
+    "role": "**Associate Front-End Developer**",
+    "url": "https://jobright.ai/jobs/info/6b25d4f814df4cb6e63c79eb?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Dunwoody, GA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**TriNet**",
+    "role": "**Associate Front-End Developer**",
+    "url": "https://jobright.ai/jobs/info/6b25d06014df4cb6e63c7729?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Atlanta, GA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Nintendo**",
+    "role": "**Assoc Engineer (NTD)**",
+    "url": "https://jobright.ai/jobs/info/6b25ce82b389ac6326ac3c55?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Redmond, WA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**BAE Systems**",
+    "role": "**Junior Developer**",
+    "url": "https://jobright.ai/jobs/info/6b1346771d0a5ca530b427ac?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "McLean, VA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**AssetMark**",
+    "role": "**Junior Calculations Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b25beee8adab3bec560bfea?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Austin, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Graf Research**",
+    "role": "**Desktop EDA Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b25eb078adab3bec560cc7f?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Fairborn, OH, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Graf Research**",
+    "role": "**Desktop EDA Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b25eb1e095adb9185288921?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Atlanta, GA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Graf Research**",
+    "role": "**Desktop EDA Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b25eb0a14df4cb6e63c7ed5?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Blacksburg, VA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "company": "**Roblox**",
+    "role": "**Software Engineer, Account Authentication**",
+    "url": "https://jobright.ai/jobs/info/6b25b4fa8c05d77f41267303?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "San Mateo, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "company": "**Leidos**",
+    "role": "**Junior Software Developer**",
+    "url": "https://jobright.ai/jobs/info/6b25b90714df4cb6e63c6f02?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Washington, DC, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "company": "**Cognizant**",
+    "role": "**Full Stack Software Developer**",
+    "url": "https://jobright.ai/jobs/info/6b1c2bb9be37db81c2bc6d40?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Plano, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-17T00:00:00+00:00"
   }
 ]
