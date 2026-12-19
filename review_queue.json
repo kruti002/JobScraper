@@ -49498,5 +49498,59 @@
     "location": "Plano, TX, United States",
     "resume_variant": "SWE",
     "posted": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "company": "Uber",
+    "role": "Software Engineering Intern - PhD",
+    "url": "https://www.uber.com/global/en/careers/list/306243",
+    "source": "github-speedyapply",
+    "location": "San Francisco, CA +2",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "**Itron, Inc.**",
+    "role": "**Firmware Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b26689e14df4cb6e63c91a1?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Liberty Lake, WA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-19T00:00:00+00:00"
+  },
+  {
+    "company": "**Boeing**",
+    "role": "**Associate Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b26bc8f8adab3bec560e878?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Maryland Heights, MO, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-19T00:00:00+00:00"
+  },
+  {
+    "company": "Invesco",
+    "role": "Early Career Engineering Intern",
+    "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Atlanta, GA",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "Invesco",
+    "role": "Early Career Intern - Engineering",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Atlanta, GA",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "**Cognizant**",
+    "role": "**Full Stack Software Developer**",
+    "url": "https://jobright.ai/jobs/info/6b1c2bd12e69ff207dfba6b6?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Plano, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-17T00:00:00+00:00"
   }
 ]
