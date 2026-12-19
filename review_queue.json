@@ -49552,5 +49552,50 @@
     "location": "Plano, TX, United States",
     "resume_variant": "SWE",
     "posted": "2026-12-17T00:00:00+00:00"
+  },
+  {
+    "company": "Prointegrate",
+    "role": "Computational Neuroscientist (AI Training)",
+    "url": "https://himalayas.app/companies/prointegrate/jobs/computational-neuroscientist-ai-training?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "ML",
+    "posted": "2026-12-19T22:52:12+00:00"
+  },
+  {
+    "company": "Prointegrate",
+    "role": "Physics Expert (Quantum Optics and Atomic Physics)",
+    "url": "https://himalayas.app/companies/prointegrate/jobs/physics-expert-quantum-optics-and-atomic-physics?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-19T22:51:17+00:00"
+  },
+  {
+    "company": "Prointegrate",
+    "role": "Spectrum Auction Strategist (Auction Expert)",
+    "url": "https://himalayas.app/companies/prointegrate/jobs/spectrum-auction-strategist-auction-expert?utm_source=api",
+    "source": "himalayas",
+    "location": "Canada, United States",
+    "resume_variant": "ML",
+    "posted": "2026-12-19T22:50:01+00:00"
+  },
+  {
+    "company": "**BAE Systems**",
+    "role": "**Full-stack Software Engineer I**",
+    "url": "https://jobright.ai/jobs/info/6b14514119a2251d9057ff4f?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Nashua, NH, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-19T00:00:00+00:00"
+  },
+  {
+    "company": "**BAE Systems**",
+    "role": "**Software Engineer I**",
+    "url": "https://jobright.ai/jobs/info/6b14511f05340fd786c52f2d?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Nashua, NH, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-19T00:00:00+00:00"
   }
 ]
