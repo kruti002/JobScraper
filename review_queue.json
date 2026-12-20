@@ -49705,5 +49705,41 @@
     "location": "New York, NY",
     "resume_variant": "Data",
     "posted": "2026-12-19T00:00:00+00:00"
+  },
+  {
+    "company": "ZERO Prostate Cancer",
+    "role": "Academic Intern - State Cancer Plans Project  - Government Relations & Advocacy",
+    "url": "https://himalayas.app/companies/zero-prostate-cancer/jobs/academic-intern-state-cancer-plans-project-government-relations-advocacy?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "ML",
+    "posted": "2026-12-20T18:37:09+00:00"
+  },
+  {
+    "company": "University of the Cumberlands",
+    "role": "IECE Adjunct",
+    "url": "https://himalayas.app/companies/university-of-the-cumberlands/jobs/iece-adjunct?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "ML",
+    "posted": "2026-12-20T18:28:51+00:00"
+  },
+  {
+    "company": "**Lockheed Martin**",
+    "role": "**Software Engineer - Early Career**",
+    "url": "https://jobright.ai/jobs/info/6b27842a8adab3bec560fd1b?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Littleton, CO, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-20T00:00:00+00:00"
+  },
+  {
+    "company": "**ByteDance**",
+    "role": "**Frontend Software Engineer (Multiple Positions)**",
+    "url": "https://jobright.ai/jobs/info/6b27e9566b78cb638370cccf?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Seattle, WA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-20T00:00:00+00:00"
   }
 ]
