@@ -49777,5 +49777,149 @@
     "location": "Chicago, IL, United States",
     "resume_variant": "SWE",
     "posted": "2026-12-20T00:00:00+00:00"
+  },
+  {
+    "company": "State of Georgia",
+    "role": "Data Engineer 1",
+    "url": "https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528?utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Atlanta, GA",
+    "resume_variant": "Data",
+    "posted": "0d"
+  },
+  {
+    "company": "Motional",
+    "role": "Research Engineering Intern - Behaviors",
+    "url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Boston, MA Pittsburgh, PA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Miratech",
+    "role": "Site Reliability Engineer - AWS & Observability",
+    "url": "https://himalayas.app/companies/miratech/jobs/site-reliability-engineer-aws-observability?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "Cloud",
+    "posted": "2026-12-21T15:56:21+00:00"
+  },
+  {
+    "company": "Banco Plata, S.A., Instituci\u00f3n de Banca M\u00faltiple",
+    "role": "Product Security Engineer - Junior+",
+    "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api",
+    "source": "himalayas",
+    "location": "Remote",
+    "resume_variant": "SWE",
+    "posted": "2026-12-21T14:47:06+00:00"
+  },
+  {
+    "company": "**Amentum**",
+    "role": "**C/C++ Software Developer**",
+    "url": "https://jobright.ai/jobs/info/6b2949d0b389ac6326acbb64?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Dahlgren, VA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-21T00:00:00+00:00"
+  },
+  {
+    "company": "**Amentum**",
+    "role": "**C/C++ Software Developer**",
+    "url": "https://jobright.ai/jobs/info/6b2949e78adab3bec5614369?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Dahlgren, VA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-21T00:00:00+00:00"
+  },
+  {
+    "company": "**RTX**",
+    "role": "**Software Engineer New Grad (Onsite)**",
+    "url": "https://jobright.ai/jobs/info/6b2949d76b78cb63837102dc?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Annapolis, MD, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-21T00:00:00+00:00"
+  },
+  {
+    "company": "**IXOPAY**",
+    "role": "**Jr. Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b29598f14df4cb6e63d03ef?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-21T00:00:00+00:00"
+  },
+  {
+    "company": "**East Texas A&M University**",
+    "role": "**Software Applications Developer I**",
+    "url": "https://jobright.ai/jobs/info/6b2958438c05d77f41270989?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "College Station, TX, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-21T00:00:00+00:00"
+  },
+  {
+    "company": "**Schimenti Construction Company**",
+    "role": "**Project Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b29526514df4cb6e63cfd53?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Rye Brook, New York, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-21T00:00:00+00:00"
+  },
+  {
+    "company": "**MSCI Inc.**",
+    "role": "**Software Engineer - Analyst**",
+    "url": "https://jobright.ai/jobs/info/6b2950978adab3bec5614672?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "New York, NY, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-21T00:00:00+00:00"
+  },
+  {
+    "company": "**Tata Consultancy Services**",
+    "role": "**Junior Java Developer**",
+    "url": "https://jobright.ai/jobs/info/6b293aca8adab3bec5613d0d?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Tampa, FL, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-21T00:00:00+00:00"
+  },
+  {
+    "company": "**ByteDance**",
+    "role": "**Software Engineer (Multiple Positions)**",
+    "url": "https://jobright.ai/jobs/info/6b28ca2814df4cb6e63ce0ed?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "San Jose, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-20T00:00:00+00:00"
+  },
+  {
+    "company": "**Virginia Tech**",
+    "role": "**Associate Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b2961618c05d77f41270edb?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Blacksburg, VA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-20T00:00:00+00:00"
+  },
+  {
+    "company": "**Symbotic**",
+    "role": "**Software Engineer, Core Systems & Platform Services**",
+    "url": "https://jobright.ai/jobs/info/6b295e1b8c05d77f41270cf0?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Wilmington, Massachusetts, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-20T00:00:00+00:00"
+  },
+  {
+    "company": "**Highmark Health**",
+    "role": "**Associate Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b29633a095adb91852910a1?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Alabama, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-20T00:00:00+00:00"
   }
 ]
