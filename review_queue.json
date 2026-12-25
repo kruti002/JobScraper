@@ -51442,5 +51442,104 @@
     "location": "San Francisco, CA, United States",
     "resume_variant": "SWE",
     "posted": "2026-12-23T00:00:00+00:00"
+  },
+  {
+    "company": "Decision Technologies",
+    "role": "Junior Software Engineer",
+    "url": "https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca?utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Washington, DC",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Insight Enterprises, Inc.",
+    "role": "Workspace Al Change Management Intern",
+    "url": "https://himalayas.app/companies/insight-enterprises-inc/jobs/workspace-al-change-management-intern?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-25T00:52:18+00:00"
+  },
+  {
+    "company": "**Amazon**",
+    "role": "New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning",
+    "url": "https://go.vansh.nyc/28W?s=A",
+    "source": "github-vanshb03",
+    "location": "Seattle, WA",
+    "resume_variant": "ML",
+    "posted": "2026-12-24T00:00:00+00:00"
+  },
+  {
+    "company": "**Accenture**",
+    "role": "***Epic MyChart Application Developer 6651514**",
+    "url": "https://jobright.ai/jobs/info/6b2daa3101d02c0be7f13305?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Albany, New York, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-24T00:00:00+00:00"
+  },
+  {
+    "company": "**Lockheed Martin**",
+    "role": "**Software Engineer - Early Career**",
+    "url": "https://jobright.ai/jobs/info/6b2c15b27906d2159fe489d5?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "King of Prussia, PA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-24T00:00:00+00:00"
+  },
+  {
+    "company": "**L3Harris Technologies**",
+    "role": "**Associate, Integration / Test Engineer 1**",
+    "url": "https://jobright.ai/jobs/info/6b2d7059236dc79e96deee8e?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Colorado Springs, CO, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-24T00:00:00+00:00"
+  },
+  {
+    "company": "**RTX**",
+    "role": "**Associate Software Engineer I \u2013 CDS / Engine System Software - Onsite**",
+    "url": "https://jobright.ai/jobs/info/6b108454311724ec505fa453?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "East Hartford, CT, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-24T00:00:00+00:00"
+  },
+  {
+    "company": "**Microsoft**",
+    "role": "**Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b2a681c90afa188b0bcbcef?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Redmond, WA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-24T00:00:00+00:00"
+  },
+  {
+    "company": "**T-Rex Solutions, LLC**",
+    "role": "**Junior Java Developer**",
+    "url": "https://jobright.ai/jobs/info/6b2d978dc470f06583e49661?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Washington, DC, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-23T00:00:00+00:00"
+  },
+  {
+    "company": "**Hewlett Packard Enterprise**",
+    "role": "**Software Engineer I**",
+    "url": "https://jobright.ai/jobs/info/6b2d94e501d02c0be7f130e0?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Sunnyvale, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-23T00:00:00+00:00"
+  },
+  {
+    "company": "**Lynx**",
+    "role": "**Software Engineer (Test Automation)**",
+    "url": "https://jobright.ai/jobs/info/6b2c08928933287d3733703c?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-23T00:00:00+00:00"
   }
 ]
