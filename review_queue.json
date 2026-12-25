@@ -51550,5 +51550,104 @@
     "location": "Sunnyvale, CA, United States",
     "resume_variant": "SWE",
     "posted": "2026-12-24T00:00:00+00:00"
+  },
+  {
+    "company": "IBM",
+    "role": "Entry Level Software Engineer",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407&utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Austin, TX",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Investment Company Institute",
+    "role": "Software Development & CRM Engineer Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Washington, DC",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Siemens",
+    "role": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Remote in USA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Siemens",
+    "role": "Software Development Intern - Simulation and Test Solutions",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Remote in USA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "IBM",
+    "role": "Software Developer Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "4 locations Austin, TX San Jose, CA Durham, NC Lowell, MA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "IBM",
+    "role": "Quantum Algorithms and Quantum Machine Learning Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Chicago, IL",
+    "resume_variant": "ML",
+    "posted": "0d"
+  },
+  {
+    "company": "IBM",
+    "role": "Hardware and Systems Developer Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Austin, TX",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "IBM",
+    "role": "Power Firmware Developer Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Austin, TX Rochester, MN",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "IBM",
+    "role": "Hardware Developer Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Austin, TX",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "**Infosys**",
+    "role": "**Specialist Programmer**",
+    "url": "https://jobright.ai/jobs/info/6b2e977f2b2cc6cccfe74481?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "South Brunswick, NJ, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-25T00:00:00+00:00"
+  },
+  {
+    "company": "**ASML**",
+    "role": "**Software Quality Assurance Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b2e7b2a2b2cc6cccfe742c1?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "San Jose, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-25T00:00:00+00:00"
   }
 ]
