@@ -51739,5 +51739,86 @@
     "location": "United States",
     "resume_variant": "Cloud",
     "posted": "2026-12-26T06:39:29+00:00"
+  },
+  {
+    "company": "Auria",
+    "role": "Junior Software Developer",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29e2dc0e438ef&utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Colorado Springs, CO Reston, VA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Fairwinds Technologies",
+    "role": "Entry Level Front End Software Engineer",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&jobId=9201569063758_1&requisitionId=9201569063758_1&utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Middletown, DE Aberdeen Proving Ground, MD United States",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "CRH",
+    "role": "Data Engineering Intern",
+    "url": "https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Atlanta, GA",
+    "resume_variant": "Data",
+    "posted": "0d"
+  },
+  {
+    "company": "Chiesi",
+    "role": "Data Science & Analytics Intern",
+    "url": "https://careers.chiesi.com/job/Boston,-MA-Intern,-Data-Science-&-Analytics-Summer-2027-MA-02108/1379730757/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Boston, MA",
+    "resume_variant": "Data",
+    "posted": "0d"
+  },
+  {
+    "company": "AO Central",
+    "role": "Remote Client Benefits Consultant",
+    "url": "https://himalayas.app/companies/ao-central/jobs/remote-client-benefits-consultant?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-26T14:18:17+00:00"
+  },
+  {
+    "company": "AO Central",
+    "role": "Member Benefits Advisor - Work From Home",
+    "url": "https://himalayas.app/companies/ao-central/jobs/member-benefits-advisor-work-from-home?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-26T13:26:06+00:00"
+  },
+  {
+    "company": "**Torentify**",
+    "role": "**Software Developer (JavaScript, HTML)**",
+    "url": "https://jobright.ai/jobs/info/6b2fcb8aa1c613142a3b377e?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Saint Louis, MO, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-26T00:00:00+00:00"
+  },
+  {
+    "company": "**Torentify**",
+    "role": "**Backend Java developer**",
+    "url": "https://jobright.ai/jobs/info/6b2fc037253dbcd7bb022eee?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Glen Allen, VA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-26T00:00:00+00:00"
+  },
+  {
+    "company": "**Torentify**",
+    "role": "**Cloud Engineer - 100% Remote**",
+    "url": "https://jobright.ai/jobs/info/6b2f6dc0241a73c892d44391?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "United States",
+    "resume_variant": "Cloud",
+    "posted": "2026-12-25T00:00:00+00:00"
   }
 ]
