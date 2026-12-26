@@ -51820,5 +51820,32 @@
     "location": "United States",
     "resume_variant": "Cloud",
     "posted": "2026-12-25T00:00:00+00:00"
+  },
+  {
+    "company": "AO Central",
+    "role": "Part-Time Policy Enrollment Specialist - Work From Home",
+    "url": "https://himalayas.app/companies/ao-central/jobs/part-time-policy-enrollment-specialist-work-from-home?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "ML",
+    "posted": "2026-12-26T18:29:06+00:00"
+  },
+  {
+    "company": "AO Central",
+    "role": "Remote Client Enrollment Advisor",
+    "url": "https://himalayas.app/companies/ao-central/jobs/remote-client-enrollment-advisor?utm_source=api",
+    "source": "himalayas",
+    "location": "United States",
+    "resume_variant": "ML",
+    "posted": "2026-12-26T18:11:23+00:00"
+  },
+  {
+    "company": "**Rhoback**",
+    "role": "**Associate Frontend Developer, UI/UX**",
+    "url": "https://jobright.ai/jobs/info/6b126c6e16fb26a9adf31031?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Charlottesville, VA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-26T00:00:00+00:00"
   }
 ]
