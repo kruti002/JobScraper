@@ -52072,5 +52072,176 @@
     "location": "Washington, DC, United States",
     "resume_variant": "SWE",
     "posted": "2026-12-27T00:00:00+00:00"
+  },
+  {
+    "company": "United Airlines",
+    "role": "Junior Full Stack Developer",
+    "url": "https://careers.united.com/us/en/job/WHQ00027118?utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Chicago, IL",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "BAE Systems",
+    "role": "Software Engineer 1 Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "United States",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Boston Children's Hospital",
+    "role": "Software Engineer Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Boston, MA",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Codal",
+    "role": "Full Stack Software Engineer Intern",
+    "url": "http://codal.jobs/?gh_jid=5520773008&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Chicago, IL",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "Cologix",
+    "role": "Business Intelligence & Data Analytics Intern",
+    "url": "https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Ashburn, VA Columbus, OH Denver, CO",
+    "resume_variant": "Data",
+    "posted": "0d"
+  },
+  {
+    "company": "Boston Children's Hospital",
+    "role": "Machine Learning in Brain Image Analysis Intern - COACH College",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Boston, MA",
+    "resume_variant": "ML",
+    "posted": "0d"
+  },
+  {
+    "company": "Boston Children's Hospital",
+    "role": "People Analytics Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841&utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Boston, MA",
+    "resume_variant": "Data",
+    "posted": "0d"
+  },
+  {
+    "company": "United Airlines",
+    "role": "Junior Full Stack Developer",
+    "url": "https://united.wd108.myworkdayjobs.com/United_Airlines/job/WHQ---Corporate-Support-Center-Willis-Tower/Junior-Full-Stack-Developer_WHQ00027118-1?utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Chicago, IL",
+    "resume_variant": "SWE",
+    "posted": "1d"
+  },
+  {
+    "company": "**United Airlines**",
+    "role": "Junior Full Stack Developer",
+    "url": "https://go.vansh.nyc/2c9?s=A",
+    "source": "github-vanshb03",
+    "location": "Chicago, IL",
+    "resume_variant": "SWE",
+    "posted": "2026-12-28T00:00:00+00:00"
+  },
+  {
+    "company": "**Microsoft**",
+    "role": "**Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b32f9cd241a73c892d4e1b8?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Redmond, WA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-28T00:00:00+00:00"
+  },
+  {
+    "company": "**CrowdStrike**",
+    "role": "**Software Engineer \u2013 Sensor, Sensor Performance and Stability (Hybrid)**",
+    "url": "https://jobright.ai/jobs/info/6b32ce5e2b2cc6cccfe7e535?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Redmond, WA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-28T00:00:00+00:00"
+  },
+  {
+    "company": "**United Airlines**",
+    "role": "**Junior Full Stack Developer**",
+    "url": "https://jobright.ai/jobs/info/6b32e584a1c613142a3bca1b?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Chicago, IL, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-28T00:00:00+00:00"
+  },
+  {
+    "company": "**IBM**",
+    "role": "**Solution Engineer - Confluent**",
+    "url": "https://jobright.ai/jobs/info/6b32f2b3253dbcd7bb02c6ba?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Lisle, IL, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-28T00:00:00+00:00"
+  },
+  {
+    "company": "**Venmo**",
+    "role": "**Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b32cf35253dbcd7bb02bb51?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Chicago, IL, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-28T00:00:00+00:00"
+  },
+  {
+    "company": "**SpaceX**",
+    "role": "**Embedded Software Engineer, Wireless (Starlink)**",
+    "url": "https://jobright.ai/jobs/info/6b32c8ae76ff64cd1eb51df5?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Palo Alto, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-28T00:00:00+00:00"
+  },
+  {
+    "company": "**Diversified Services Network, Inc.**",
+    "role": "**(1124905) IT Quality Test Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b32b265253dbcd7bb02b23d?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Chicago, IL, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-28T00:00:00+00:00"
+  },
+  {
+    "company": "**WILSON-MCSHANE CORPORATION**",
+    "role": "**COBOL DEVELOPER**",
+    "url": "https://jobright.ai/jobs/info/6b32cd9b76ff64cd1eb5206c?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Bloomington, MN, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-28T00:00:00+00:00"
+  },
+  {
+    "company": "**Symbotic**",
+    "role": "**New Grad- Software Engineer, Platform**",
+    "url": "https://jobright.ai/jobs/info/6b32d6654eb7c84abddb2d6b?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Wilmington, Massachusetts, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-27T00:00:00+00:00"
+  },
+  {
+    "company": "**Diversified Services Network, Inc.**",
+    "role": "**(1124905) IT Quality Test Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b32b25d76ff64cd1eb5180c?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Chicago, IL, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-27T00:00:00+00:00"
   }
 ]
