@@ -52549,5 +52549,158 @@
     "location": "Pittsburgh, PA, United States",
     "resume_variant": "SWE",
     "posted": "2026-12-28T00:00:00+00:00"
+  },
+  {
+    "company": "Loop",
+    "role": "AI Software Engineer New Grad",
+    "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16?utm_source=Simplify&ref=Simplify",
+    "source": "simplify-newgrad",
+    "location": "Chicago, IL",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "DC Water",
+    "role": "Water Infrastructure Intern - Water Infrastructure",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Washington, DC",
+    "resume_variant": "Cloud",
+    "posted": "0d"
+  },
+  {
+    "company": "DC Water",
+    "role": "Water Infrastructure Intern",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Washington, DC",
+    "resume_variant": "Cloud",
+    "posted": "0d"
+  },
+  {
+    "company": "DC Water",
+    "role": "Engineering and Technical Services Planning Intern - Multiple Teams",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Washington, DC",
+    "resume_variant": "SWE",
+    "posted": "0d"
+  },
+  {
+    "company": "DC Water",
+    "role": "Facilities Asset Data Analytics Intern",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Washington, DC",
+    "resume_variant": "Data",
+    "posted": "0d"
+  },
+  {
+    "company": "DC Water",
+    "role": "Water Infrastructure Intern",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Washington, DC",
+    "resume_variant": "Cloud",
+    "posted": "0d"
+  },
+  {
+    "company": "DC Water",
+    "role": "Summer Intern - Pumping Data Analytics",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Washington, DC",
+    "resume_variant": "Data",
+    "posted": "0d"
+  },
+  {
+    "company": "DC Water",
+    "role": "Summer Intern - IT-Data and Analytics",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Washington, DC",
+    "resume_variant": "Data",
+    "posted": "0d"
+  },
+  {
+    "company": "DC Water",
+    "role": "Water Infrastructure Intern",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406?utm_source=Simplify&ref=Simplify",
+    "source": "github-simplify-intern",
+    "location": "Washington, DC",
+    "resume_variant": "Cloud",
+    "posted": "0d"
+  },
+  {
+    "company": "**Torentify**",
+    "role": "**Associate Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b3522374c09c305ccd913e2?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Albuquerque, NM, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-30T00:00:00+00:00"
+  },
+  {
+    "company": "**Boeing**",
+    "role": "**Software Engineer - Entry Level**",
+    "url": "https://jobright.ai/jobs/info/6afd0fcf56aa9772e7d5656a?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Annapolis Junction, MD, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-30T00:00:00+00:00"
+  },
+  {
+    "company": "**IBM**",
+    "role": "**Application Developer-Java & Web Technologies**",
+    "url": "https://jobright.ai/jobs/info/6b12e1a927e95e21ac714833?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Durham, NC, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-30T00:00:00+00:00"
+  },
+  {
+    "company": "**Augury**",
+    "role": "**Application Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b1b2cc062673928271bcaad?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-30T00:00:00+00:00"
+  },
+  {
+    "company": "**Venmo**",
+    "role": "**Software Engineer, iOS**",
+    "url": "https://jobright.ai/jobs/info/6b34324b8c97ce6de2978aeb?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "New York, NY, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-30T00:00:00+00:00"
+  },
+  {
+    "company": "**Advanced Facility Solutions**",
+    "role": "**Web Developer**",
+    "url": "https://jobright.ai/jobs/info/6b351a5d4aff1da020ca343f?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "San Jose, CA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-29T00:00:00+00:00"
+  },
+  {
+    "company": "**Microsoft**",
+    "role": "**Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b34f41a15592f2f616f755e?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Redmond, WA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-28T00:00:00+00:00"
+  },
+  {
+    "company": "**Microsoft**",
+    "role": "**Software Engineer**",
+    "url": "https://jobright.ai/jobs/info/6b34f4102509c7c268dd70e9?utm_campaign=Software%20Engineering&utm_source=1103",
+    "source": "github-jobright",
+    "location": "Redmond, WA, United States",
+    "resume_variant": "SWE",
+    "posted": "2026-12-28T00:00:00+00:00"
   }
 ]
